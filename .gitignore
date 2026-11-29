@@ -1,0 +1,11 @@
+.venv/
+.venv-compiam/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+outputs/
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aiff
